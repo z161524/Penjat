@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Joc</title>
+        <div>Joc Del Penjat</div>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script> 
+            var paraules = "";
+            var vidas = 7;
+            var letras = "";
+            function comprovar() {
+            var lletra = document.getElementById("letra").value;
+            switch(lletra) {
+                case "á":
+                case "à":
+                    lletra = "a";
+                    break;
+                case "é":
+                case "è":
+                    lletra = "e";
+                    break;
+                case "í":
+                case "ì":
+                    lletra = "i";
+                    break; 
+                case "ó":
+                case "ò":
+                    lletra = "o";
+                    break;
+                case "ú":
+                case "ù":
+                    lletra = "u";
+                    break;
+               default:
+               //Tot això posa 7 vides, crea la variant de lletra, que és per a ses lletres que poses, 
+               // i es break converteix ses vocals accentuades en vocals normals a s’hora de posar ses 
+               // lletres a paraula i a lletra.
+            }
+            
+            // window.alert(lletra);
+             if  ( (lletra >= "a") && (lletra <= "m" ) || (lletra === "ç") ) {
+              alert("Correcto");
+              paraules = paraules + lletra + " ";
+            document.getElementById("paraules").innerHTML = paraules; 
+            } else  if  ( (lletra >= "n") && (lletra <= "z" ) || (lletra === "ñ") ) {
+              alert("Incorrecto");
+              letras = letras + lletra + " ";
+            document.getElementById("letras").innerHTML = letras; 
+            vidas= vidas - 1;
+            document.getElementById("vidas").innerHTML = vidas;
+            //Tot això el que fa es que si la lletra esta entre a i n es correcta i entre n i
+            // z incorrecta tambe agregant la ñ i ç.
+          }
+      
+          if (vidas <=0 ) {
+            alert("Has perdido");
+            }
+          else if (paraules.length>=14){
+            alert("Has ganado");
+             }
+             //Això el que fa es quan les vidas arriban a 0 posa has perdut i si i hi ha 7 lletras 
+             //en correcte has guanyat "el 14 es que tambe es agrega els espais".
+        }
+         
+              
+            //Lo de abaix dona un id a la paraula, vides... a mes fa la funcio de comprovar i
+            // posa que es pugi posar nomes una lletra.  
+        </script>
+    </head>
+    <body>
+     
+        <h1>Joc Del Penjat</h1>    
+        <form action="/action_page.php">
+  <label for="letra">Introduce una letra</label>
+  <input type="text" id="letra" name="letra" maxlength="1">
+  <input type="button" onclick="comprovar()" value="Comprovar">
+  <form/>
+  <h2>Paraula</h2>
+  <div id="paraules">_ _ _ _ _ </div>
+  <h2>Vidas</h2>
+  <div id="vidas">_ </div>
+  <h2>Letres</h2>
+  <div id="letras">_ _ _ _ _</div>
+    </body>
+</html>
