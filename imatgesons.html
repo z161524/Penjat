@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Joc</title>
+        <div>Joc Del Penjat</div>
+        <meta charset="UTF-8">
+        <link href="css/penjat.css" rel="stylesheet" type="text/css"/>
+        <script src="js/penjat.js" type="text/javascript"></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       
+    </head>
+    <body onload="AmagaImg();" 
+        style="background-image: url('img/Desert.png');
+        background-size: 640px 480px; background-repeat: no-repeat;">
+<script>     
+window.onkeypress = function(ev0bject) {
+    if(ev0bject.keyCode == 13) { comprovar(); }
+   
+} 
+</script>
+<!-- Aixó el que fa es que es pugui comprovar amb la tecla enter -->
+
+          <h1>Joc Del Penjat</h1>    
+        <table>
+            <tr>
+            <td>
+  <label for="letra">Introduce una letra</label>
+  <input type="text" id="letra" name="letra" maxlength="1">
+  <input type="button" onclick="comprovar()" value="Comprovar">
+  <form/>
+  <h2>Paraula</h2>
+  <div id="paraules">_ _ _ _ _ </div>
+  <h2>Vidas</h2>
+  <div id="vidas">_ </div>
+  <h2>Letres</h2>
+  <div id="letras">_ _ _ _ _</div>
+        </td>
+        <td>
+  <img src="img/ahorcado_0.png" id="foto0" title="te queden 6 vides" style="width:280px;height:270px;"/>
+  <img src="img/ahorcado_1.png" id="foto1" title="te queden 5 vides" style="width:280px;height:270px;"/>
+  <img src="img/ahorcado_2.png" id="foto2" title="te queden 4 vides" style="width:280px;height:270px;"/>
+  <img src="img/ahorcado_3.png" id="foto3" title="te queden 3 vides" style="width:280px;height:270px;"/>
+  <img src="img/ahorcado_4.png" id="foto4" title="te queden 2 vides" style="width:280px;height:270px;"/>
+  <img src="img/ahorcado_5.png" id="foto5" title="te queden 1 vides" style="width:280px;height:270px;"/>
+  <img src="img/ahorcado_6.png" id="foto6" title="te queden 0 vides" style="width:280px;height:270px;"/>
+        </td>
+  </tr>
+  <tr>
+  <td>
+  </td>
+  </tr>
+  <!-- Aixó fa el boto de comprovar, fa un  id i li posa una mida a les imatges i tambe posa els apartats de vides, paraules... -->
+
+   <tr>
+       <td>
+
+    Crèdits: 
+                    <a href="https://prosselloe.wordpress.com/?p=5862" target="_blank">
+                       <span id="Scratch">Joc Penjat on Scratch</span></a>    
+      
+       
+  </td>
+   </tr>
+</table>
+          <div id="Guia">
+              <img src="img/disfraz3.png" id="disfraz3"
+                   style="width:86px;height:90px;"
+                   title="Hola, soc en Pep Gonella i seré el teu Moix Guía,
+                   perquè els cans no tenen vides!">
+                   <img src="img/disfraz2.png" id="disfraz2"
+                   style="width:86px;height:90px;" title=""Has encertat!">
+                   <img src="img/disfraz1.png" id="disfraz1"
+                        style="width:86px;height:90px;" title="Has fallat!">
+          </div>
+                  
+         <!-- Aixó posa las imates dels moixos i les posa una mida i un id. -->
+         
+                  
+                  
+         
+          
+          
+          
+          
+       
+          
+          
+          
+<div id="audios">
+      <audio id="mysteri">
+          <source src="aud/mystery.mp3" type="audio/mpeg">
+      </audio>
+  
+  <audio id="miau">
+      <source src="aud/miau.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio id="clock">
+      <source src="aud/clock_ticking.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio id="cheer">
+      <source src="aud/cheer.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio id="cat">
+      <source src="aud/cat-fight.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio  id="boom">
+      <source src="aud/boom_cloud.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio id="bell3">
+      <source src="aud/bell_toll_x3.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio id="bell">
+      <source src="aud/bell_toll.mp3" type="audio/mpeg">
+  </audio>
+      
+  </div>
+
+    </body>
+</html>
